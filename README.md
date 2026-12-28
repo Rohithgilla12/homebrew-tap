@@ -7,7 +7,7 @@ Homebrew formulae for [Data Peek](https://github.com/Rohithgilla12/data-peek), [
 ```bash
 brew tap Rohithgilla12/tap
 brew install --cask data-peek
-brew install --cask float
+brew install --cask Rohithgilla12/tap/float
 ```
 
 ## Updating
