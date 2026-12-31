@@ -1,6 +1,6 @@
 cask "data-peek" do
-  version "0.41.2"
-  sha256 "2b26615a7b5d12bd6afcb411bb90e238a389a3a417284891f0209fb826c01cdd"
+  version "0.41.3"
+  sha256 "441df7619eefc2af3da10b53f7da1e03ff5deee67e8028f521ae77681967dcf2"
 
   url "https://github.com/Rohithgilla12/data-peek/releases/download/v#{version}/data-peek-#{version}-arm64.dmg"
   name "Data Peek"
